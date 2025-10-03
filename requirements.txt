@@ -1,0 +1,7 @@
+requests
+openai
+pandas
+python-dotenv
+dotenv 
+schedule
+snowflake-connector-python
