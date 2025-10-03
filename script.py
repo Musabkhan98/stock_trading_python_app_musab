@@ -3,12 +3,14 @@ import requests
 import os 
 import csv
 from dotenv import load_dotenv
-from datetime import datetime
+from datetime import datetime, date
 import snowflake.connector
 from snowflake.connector.pandas_tools import write_pandas
 import pandas as pd
 
 load_dotenv() 
+
+print("hello workd") 
 
 API_KEY = os.getenv("POLYGON_API_KEY")
 
@@ -40,7 +42,6 @@ def create_snowflake_connection():
         print(f"Error connecting to Snowflake: {str(e)}")
         return None 
 
-print(create_snowflake_connection())
 
 def create_table_if_not_exists(conn):
     """
